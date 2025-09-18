@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" /> <!-- Định nghĩa mã hóa ký tự UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Cấu hình responsive cho thiết bị di động -->
+    <title>NFT Marketplace</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+
+<body>
+    <div class="wrap">
+        <header class="header">
+            <a href="index.html">
+                <img src="./img/Logo.png" alt="NFT Marketplace" /> <!-- Logo của trang -->
+            </a>
+
+            <nav class="navigation"> <!-- Thanh điều hướng -->
+                <ul class="menu"> <!-- Danh sách menu -->
+                    <li class="menu-item">
+                        <a href="#" class="menu-link">Marketplace</a> <!-- Liên kết đến Marketplace -->
+                    </li>
+                    <li class="menu-item">
+                        <a href="#" class="menu-link">Rankings</a> <!-- Liên kết đến Rankings -->
+                    </li>
+                    <li class="menu-item">
+                        <a href="#" class="menu-link">Connect a wallet</a> <!-- Liên kết để kết nối ví -->
+                    </li>
+                </ul>
+
+                <button type="button" class="btn btn-primary btn-small"> <!-- Nút Sign Up với các class tùy chỉnh -->
+                    <span class="btn-icon">
+                        <img src="./img/User.png" alt="" /> <!-- Biểu tượng người dùng -->
+                    </span>
+                    <span class="btn-text">Sign Up</span> <!-- Văn bản nút -->
+                </button>
+            </nav>
+        </header>
+
+        <main>
+            <div class="section section-hero">
+                <div class="container">
+                    <div class="hero-inner">
+                        <div class="hero-content">
+
+                            <div class="section-heading">
+                                <div class="heading-text">
+                                    <h2 class="section-title">Discover digital art & Collect NFTs</h2>
+                                    <p class="section-subtile">NFT marketplace UI created with Anima for Figma. Collect,
+                                        buy and sell art from more than 20k NFT artists.</p>
+                                </div>
+
+                            </div>
+                            <div class="hero-button">
+                                <div class="btn btn-primary ">
+                                    <span> <img src="" alt=""></span>
+                                    <span>Get Started</span>
+
+                                </div>
+                            </div>
+
+                            <ul class="additional-info-list">
+                                <li class="additional-info-item">
+                                    <span class="value">240k+</span>
+                                    <span class="label">Total Sales</span>
+
+                                </li>
+                                <li class="additional-info-item">
+                                    <span class="value">100k+</span>
+                                    <span class="label">Auctions</span>
+
+                                </li>
+                                <li class="additional-info-item">
+                                    <span class="value">240k+</span>
+                                    <span class="label">Artists</span>
+
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="hero-media">
+                            <div class="hero-media-box">
+                                <img src="./img/img_hero-media01.png" alt=" MEdia01">
+                            </div>
+                            <div class="hero-media-info">
+                                <div class="nft-info">
+                                    <h3 class="nft-info-title"> Space Walking</h3>
+                                    <div class="nft-info-box">
+                                        <span class="nft-info-avatar">
+                                            <img src="./img/nft_info_avatar01.png" alt="avatar info 01">
+                                        </span>
+                                        <span class="nft-info-name">Animakid</span>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class=".section section-collection">
+                <div class="container">
+                    <div class="section-heading">
+
+                        <div class="heading-text">
+                            <h2 class="section-title">Trending Collection</h2>
+                            <p class="section-subtile">Checkout our weekly updated trending collection.</p>
+                        </div>
+                    </div>
+
+                    <ul class="collection-list">
+                        <li class="collection-item">
+                            <div class="collection-card">
+                                <div class="collection-image">
+                                    <img src="./img/collection-image001.png" alt="Collection Image 01">
+                                </div>
+
+                                <ul class="collection-thumbnails">
+                                    <li class="collection-thumbnail ">
+                                        <img src="./img/img_collection_thumb01.png" alt="">
+                                    </li>
+
+                                    <li class="collection-thumbnail">
+                                        <img src="./img/img_collection_thumb02.png" alt="">
+                                    </li>
+
+                                    <li class="collection-thumbnail">
+                                        <button type="button" class="btn-additional">1025+</button>
+                                    </li>
+                                </ul>
+
+                                <div class="nft-info">
+                                    <h3 class="nft-info-title"> DSGN Animals</h3>
+                                    <div class="nft-info-box">
+                                        <span class="nft-info-avatar">
+                                            <img src="./img/nft_info_avatar01.png" alt="avatar info 01">
+                                        </span>
+                                        <span class="nft-info-name">MrFox</span>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+                        <li class="collection-item">
+                            <div class="collection-card">
+                                <div class="collection-image">
+                                    <img src="./img/collection-image001.png" alt="Collection Image 01">
+                                </div>
+
+                                <ul class="collection-thumbnails">
+                                    <li class="collection-thumbnail ">
+                                        <img src="./img/img_collection_thumb01.png" alt="">
+                                    </li>
+
+                                    <li class="collection-thumbnail">
+                                        <img src="./img/img_collection_thumb02.png" alt="">
+                                    </li>
+
+                                    <li class="collection-thumbnail">
+                                        <button type="button" class="btn-additional">1025+</button>
+                                    </li>
+                                </ul>
+
+                                <div class="nft-info">
+                                    <h3 class="nft-info-title"> DSGN Animals</h3>
+                                    <div class="nft-info-box">
+                                        <span class="nft-info-avatar">
+                                            <img src="./img/nft_info_avatar01.png" alt="avatar info 01">
+                                        </span>
+                                        <span class="nft-info-name">MrFox</span>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+                        <li class="collection-item">
+                            <div class="collection-card">
+                                <div class="collection-image">
+                                    <img src="./img/collection-image001.png" alt="Collection Image 01">
+                                </div>
+
+                                <ul class="collection-thumbnails">
+                                    <li class="collection-thumbnail ">
+                                        <img src="./img/img_collection_thumb01.png" alt="">
+                                    </li>
+
+                                    <li class="collection-thumbnail">
+                                        <img src="./img/img_collection_thumb02.png" alt="">
+                                    </li>
+
+                                    <li class="collection-thumbnail">
+                                        <button type="button" class="btn-additional">1025+</button>
+                                    </li>
+                                </ul>
+
+                                <div class="nft-info">
+                                    <h3 class="nft-info-title"> DSGN Animals</h3>
+                                    <div class="nft-info-box">
+                                        <span class="nft-info-avatar">
+                                            <img src="./img/nft_info_avatar01.png" alt="avatar info 01">
+                                        </span>
+                                        <span class="nft-info-name">MrFox</span>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="section section-creators">
+                <div class="container">
+
+
+                    <div class="section-heading">
+                        <div class="heading-text">
+                            <h2 class="section-title">Top Creators</h2>
+                            <p class="section-subtile">Checkout Top Rated Creators on the NFT Marketplace</p>
+                        </div>
+                        <button type="button" class=" btn btn-outline ">
+                            <span class="btn-icon"> <img src="./img/icon_rocket.png" alt=""></span>
+                            <span class="btn-text">View Rankings</span>
+
+                        </button>
+                    </div>
+                    <ul class="Creator-list">
+
+                        <li class="creator-item">
+
+
+                            <div class="creator-card">
+                                <span class="creator-rank"> 1</span>
+                                <div class="careat-image">
+                                    <img src="./img/img_creator01.png" alt="Keepitreal">
+
+                                </div>
+                                <div class="creator-info">
+                                    <h3 class="creator-name">Keepitreal</h3>
+                                    <div class="creator-sales">
+                                        <span class="label">Total Sales:</span>
+                                        <span class="coin">34.53 ETH</span>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </li>
+                        <li class="creator-item">
+
+
+                            <div class="creator-card">
+                                <span class="creator-rank"> 2</span>
+                                <div class="careat-image">
+                                    <img src="./img/img_creator02.png" alt="DigiLab">
+
+                                </div>
+                                <div class="creator-info">
+                                    <h3 class="creator-name">DigiLab</h3>
+                                    <div class="creator-sales">
+                                        <span class="label">Total Sales:</span>
+                                        <span class="coin">34.53 ETH</span>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </li>
+                        <li class="creator-item">
+
+
+                            <div class="creator-card">
+                                <span class="creator-rank"> 3</span>
+                                <div class="careat-image">
+                                    <img src="./img/img_creator03.png" alt="GravityOne">
+
+                                </div>
+                                <div class="creator-info">
+                                    <h3 class="creator-name">GravityOne</h3>
+                                    <div class="creator-sales">
+                                        <span class="label">Total Sales:</span>
+                                        <span class="coin">34.53 ETH</span>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </li>
+                        <li class="creator-item">
+
+
+                            <div class="creator-card">
+                                <span class="creator-rank"> 4</span>
+                                <div class="careat-image">
+                                    <img src="./img/img_creator04.png" alt="Juanie">
+
+                                </div>
+                                <div class="creator-info">
+                                    <h3 class="creator-name">Juanie</h3>
+                                    <div class="creator-sales">
+                                        <span class="label">Total Sales:</span>
+                                        <span class="coin">34.53 ETH</span>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </li>
+                        <li class="creator-item">
+
+
+                            <div class="creator-card">
+                                <span class="creator-rank"> 5</span>
+                                <div class="careat-image">
+                                    <img src="./img/img_creator05.png" alt="BlueWhale">
+
+                                </div>
+                                <div class="creator-info">
+                                    <h3 class="creator-name">BlueWhale</h3>
+                                    <div class="creator-sales">
+                                        <span class="label">Total Sales:</span>
+                                        <span class="coin">34.53 ETH</span>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </li>
+                        <li class="creator-item">
+
+
+                            <div class="creator-card">
+                                <span class="creator-rank"> 6</span>
+                                <div class="careat-image">
+                                    <img src="./img/img_creator06.png" alt="Mr Fox">
+
+                                </div>
+                                <div class="creator-info">
+                                    <h3 class="creator-name">Mr Fox</h3>
+                                    <div class="creator-sales">
+                                        <span class="label">Total Sales:</span>
+                                        <span class="coin">34.53 ETH</span>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </li>
+                        <li class="creator-item">
+
+
+                            <div class="creator-card">
+                                <span class="creator-rank"> 7</span>
+                                <div class="careat-image">
+                                    <img src="./img/img_creator07.png" alt="Shroomie">
+
+                                </div>
+                                <div class="creator-info">
+                                    <h3 class="creator-name">Shroomie</h3>
+                                    <div class="creator-sales">
+                                        <span class="label">Total Sales:</span>
+                                        <span class="coin">34.53 ETH</span>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </li>
+                        <li class="creator-item">
+
+
+                            <div class="creator-card">
+                                <span class="creator-rank"> 8</span>
+                                <div class="careat-image">
+                                    <img src="./img/img_creator08.png" alt="Robotica">
+
+                                </div>
+                                <div class="creator-info">
+                                    <h3 class="creator-name">Robotica</h3>
+                                    <div class="creator-sales">
+                                        <span class="label">Total Sales:</span>
+                                        <span class="coin">34.53 ETH</span>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </li>
+                        <li class="creator-item">
+
+
+                            <div class="creator-card">
+                                <span class="creator-rank"> 9</span>
+                                <div class="careat-image">
+                                    <img src="./img/img_creator09.png" alt="RustyRobot">
+
+                                </div>
+                                <div class="creator-info">
+                                    <h3 class="creator-name">RustyRobot</h3>
+                                    <div class="creator-sales">
+                                        <span class="label">Total Sales:</span>
+                                        <span class="coin">34.53 ETH</span>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </li>
+                        <li class="creator-item">
+
+
+                            <div class="creator-card">
+                                <span class="creator-rank"> 10</span>
+                                <div class="careat-image">
+                                    <img src="./img/img_creator10.png" alt="Animakid">
+
+                                </div>
+                                <div class="creator-info">
+                                    <h3 class="creator-name">Animakid</h3>
+                                    <div class="creator-sales">
+                                        <span class="label">Total Sales:</span>
+                                        <span class="coin">34.53 ETH</span>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </li>
+                        <li class="creator-item">
+
+
+                            <div class="creator-card">
+                                <span class="creator-rank"> 11</span>
+                                <div class="careat-image">
+                                    <img src="./img/img_creator11.png" alt="Dotgu">
+
+                                </div>
+                                <div class="creator-info">
+                                    <h3 class="creator-name">Dotgu</h3>
+                                    <div class="creator-sales">
+                                        <span class="label">Total Sales:</span>
+                                        <span class="coin">34.53 ETH</span>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </li>
+                        <li class="creator-item">
+
+
+                            <div class="creator-card">
+                                <span class="creator-rank"> 12</span>
+                                <div class="careat-image">
+                                    <img src="./img/img_creator12.png" alt="Ghiblier">
+
+                                </div>
+                                <div class="creator-info">
+                                    <h3 class="creator-name">Ghiblier</h3>
+                                    <div class="creator-sales">
+                                        <span class="label">Total Sales:</span>
+                                        <span class="coin">34.53 ETH</span>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+
+            <div class="section section-categories">
+                <div class="container">
+                    <div class="section-heading">
+                        <div class="heading-text">
+                            <h2 class="section-title">TBrowse Categories</h2>
+                        </div>
+                    </div>
+
+                    <ul class="category-list">
+                        <li class="category-item">
+                            <div class="category-card">
+                                <div class="category-image">
+                                    <img src="./img/img_category_icon01.png" alt="Category Card">
+                                </div>
+                                <div class="category-info">
+                                    <h3>Art</h3>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="category-item">
+                            <div class="category-card">
+                                <div class="category-image">
+                                    <img src="./img/img_category02.png" alt="Category Card">
+                                </div>
+                                <div class="category-info">
+                                    <h3>Art</h3>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="category-item">
+                            <div class="category-card">
+                                <div class="category-image">
+                                    <img src="./img/img_category_icon01.png" alt="Category Card">
+                                </div>
+                                <div class="category-info">
+                                    <h3>Art</h3>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="category-item">
+                            <div class="category-card">
+                                <div class="category-image">
+                                    <img src="./img/img_category_icon01.png" alt="Category Card">
+                                </div>
+                                <div class="category-info">
+                                    <h3 class="category-title">Art</h3>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="category-item">
+                            <div class="category-card">
+                                <div class="category-image">
+                                    <img src="./img/img_category_icon01.png" alt="Category Card">
+                                </div>
+                                <div class="category-info">
+                                    <h3 class="category-title">Art</h3>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="category-item">
+                            <div class="category-card">
+                                <div class="category-image">
+                                    <img src="./img/img_category_icon01.png" alt="Category Card">
+                                </div>
+                                <div class="category-info">
+                                    <h3 class="category-title">Art</h3>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="category-item">
+                            <div class="category-card">
+                                <div class="category-image">
+                                    <img src="./img/img_category_icon01.png" alt="Category Card">
+                                </div>
+                                <div class="category-info">
+                                    <h3 class="category-title">Art</h3>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="category-item">
+                            <div class="category-card">
+                                <div class="category-image">
+                                    <img src="./img/img_category_icon01.png" alt="Category Card">
+                                </div>
+                                <div class="category-info">
+                                    <h3 class="category-title">Art</h3>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+
+
+                </div>
+            </div>
+
+            <div class="section section-discover">
+                <div class="container">
+                    <div class="section-heading">
+                        <div class="heading-text">
+                            <h2 class="section-title">Discover More NFTs</h2>
+                            <p class="section-subtile">Explore new trending NFTs</p>
+                        </div>
+                        <button type="button" class=" btn btn-outline ">
+                            <span class="btn-icon"> <img src="./img/img_eye.png" alt=""></span>
+                            <span class="btn-text">See All</span>
+
+                        </button>
+                    </div>
+
+                    <ul class="discover-list">
+                        <li class="discover-item">
+                            <div class="discover-card">
+                                <div class="image-discover">
+                                    <img src="./img/img_discover01.png" alt="">
+                                </div>
+
+                                <div class="discover-bid-info">
+
+                                    <div class="nft-info">
+                                        <h3 class="nft-info-title">Distant Galaxy</h3>
+                                        <div class="nft-info-box">
+                                            <span class="nft-info-avatar">
+                                                <img src="./img/nft_info_avatar01.png" alt="avatar info 01">
+                                            </span>
+                                            <span class="nft-info-name">MoonDancer</span>
+                                        </div>
+
+                                    </div>
+                                    <div class="discove-price-bid">
+
+                                        <div class="discover-price">
+                                            <span class="label"> Price</span>
+                                            <span class="value">1.63 ETH</span>
+                                        </div>
+
+                                        <div class="discover-bid">
+                                            <span class="label"> Price</span>
+                                            <span class="value">1.63 ETH</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="discover-item">
+                            <div class="discover-card">
+                                <div class="image-discover">
+                                    <img src="./img/img_discover01.png" alt="">
+                                </div>
+
+                                <div class="discover-bid-info">
+
+                                    <div class="nft-info">
+                                        <h3 class="nft-info-title">Distant Galaxy</h3>
+                                        <div class="nft-info-box">
+                                            <span class="nft-info-avatar">
+                                                <img src="./img/nft_info_avatar01.png" alt="avatar info 01">
+                                            </span>
+                                            <span class="nft-info-name">MoonDancer</span>
+                                        </div>
+
+                                    </div>
+                                    <div class="discove-price-bid">
+
+                                        <div class="discover-price">
+                                            <span class="label"> Price</span>
+                                            <span class="value">1.63 ETH</span>
+                                        </div>
+
+                                        <div class="discover-bid">
+                                            <span class="label"> Price</span>
+                                            <span class="value">1.63 ETH</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="discover-item">
+                            <div class="discover-card">
+                                <div class="image-discover">
+                                    <img src="./img/img_discover01.png" alt="">
+                                </div>
+
+                                <div class="discover-bid-info">
+
+                                    <div class="nft-info">
+                                        <h3 class="nft-info-title">Distant Galaxy</h3>
+                                        <div class="nft-info-box">
+                                            <span class="nft-info-avatar">
+                                                <img src="./img/nft_info_avatar01.png" alt="avatar info 01">
+                                            </span>
+                                            <span class="nft-info-name">MoonDancer</span>
+                                        </div>
+
+                                    </div>
+                                    <div class="discove-price-bid">
+
+                                        <div class="discover-price">
+                                            <span class="label"> Price</span>
+                                            <span class="value">1.63 ETH</span>
+                                        </div>
+
+                                        <div class="discover-bid">
+                                            <span class="label"> Price</span>
+                                            <span class="value">1.63 ETH</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+
+
+                </div>
+            </div>
+
+            <div class="section section-works">
+                <div class="container">
+                    <div class="section-heading">
+                        <div class="heading-text">
+                            <h2 class="section-title">How it works</h2>
+                            <p class="section-subtile">Find out how to get started</p>
+                        </div>
+
+                    </div>
+
+                    <ul class="work-list">
+                        <li class="work-item">
+                            <div class="work-card">
+                                <div class="work-icon">
+                                    <div class="icon-wrapper">
+                                        <img src="./img/icon_wallet.png" alt="Wallet Icon">
+                                    </div>
+                                </div>
+                                <div class="work-info">
+                                    <h3 class="work-name">Setup Your wallet</h3>
+                                    <p class="work-description">Set up your wallet of choice. Connect it to the Animarket by clicking the wallet icon in the top right corner.</p>
+                                </div>
+                            </div>
+                        </li>
+                        
+                        <li class="work-item">
+                            <div class="work-card">
+                                <div class="work-icon">
+                                    <div class="icon-wrapper">
+                                        <img src="./img/icon_collection.png" alt="Collection Icon">
+                                    </div>
+                                </div>
+                                <div class="work-info">
+                                    <h3 class="work-name">Create Collection</h3>
+                                    <p class="work-description">Upload your work and setup your collection. Add a description, social links and floor price.</p>
+                                </div>
+                            </div>
+                        </li>
+                        
+                        <li class="work-item">
+                            <div class="work-card">
+                                <div class="work-icon">
+                                    <div class="icon-wrapper">
+                                        <img src="./img/icon_earning.png" alt="Earning Icon">
+                                    </div>
+                                </div>
+                                <div class="work-info">
+                                    <h3 class="work-name">Start Earning</h3>
+                                    <p class="work-description">Choose between auctions and fixed-price listings. Start earning by selling your NFTs or trading others.</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+
+            <!-- Join Our Weekly Digest Section -->
+            <div class="section section-newsletter">
+                <div class="container">
+                    <div class="newsletter-content">
+                        <div class="newsletter-image">
+                            <img src="./img/astronaut_reading.png" alt="Astronaut reading newspaper">
+                        </div>
+                        <div class="newsletter-info">
+                            <h2 class="newsletter-title">Join Our Weekly Digest</h2>
+                            <p class="newsletter-subtitle">Get Exclusive Promotions & Updates Straight To Your Inbox.</p>
+                            <form class="newsletter-form" id="newsletterForm">
+                                <div class="form-group">
+                                    <input 
+                                        type="email" 
+                                        id="email" 
+                                        name="email" 
+                                        class="form-input" 
+                                        placeholder="Enter your email here"
+                                        required
+                                    >
+                                    <button type="submit" class="btn btn-primary newsletter-btn">
+                                        <span class="btn-icon">
+                                            <img src="./img/icon_envelope.png" alt="Subscribe">
+                                        </span>
+                                        <span class="btn-text">Subscribe</span>
+                                    </button>
+                                </div>
+                                <div class="form-message" id="formMessage"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-column footer-brand">
+                        <div class="footer-logo">
+                            <img src="./img/Logo.png" alt="NFT Marketplace">
+                            <h3>NFT Marketplace</h3>
+                        </div>
+                        <p class="footer-description">NFT marketplace UI created with Anima for Figma.</p>
+                        <p class="footer-community">Join our community</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link">
+                                <img src="./img/icon_discord.png" alt="Discord">
+                            </a>
+                            <a href="#" class="social-link">
+                                <img src="./img/icon_youtube.png" alt="YouTube">
+                            </a>
+                            <a href="#" class="social-link">
+                                <img src="./img/icon_twitter.png" alt="Twitter">
+                            </a>
+                            <a href="#" class="social-link">
+                                <img src="./img/icon_instagram.png" alt="Instagram">
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-title">Explore</h4>
+                        <ul class="footer-links">
+                            <li><a href="#" class="footer-link">Marketplace</a></li>
+                            <li><a href="#" class="footer-link">Rankings</a></li>
+                            <li><a href="#" class="footer-link">Connect a wallet</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4 class="footer-title">Join Our Weekly Digest</h4>
+                        <p class="footer-newsletter-desc">Get exclusive promotions & updates straight to your inbox.</p>
+                        <form class="footer-newsletter-form" id="footerNewsletterForm">
+                            <div class="footer-form-group">
+                                <input 
+                                    type="email" 
+                                    id="footerEmail" 
+                                    name="email" 
+                                    class="footer-form-input" 
+                                    placeholder="Enter your email here"
+                                    required
+                                >
+                                <button type="submit" class="btn btn-primary footer-newsletter-btn">
+                                    <span class="btn-text">Subscribe</span>
+                                </button>
+                            </div>
+                            <div class="form-message" id="footerFormMessage"></div>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="footer-divider"></div>
+                
+                <div class="footer-bottom">
+                    <p class="footer-copyright">© NFT Market. Use this template freely.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Reusable Form Component -->
+</body>
+
+</html>
